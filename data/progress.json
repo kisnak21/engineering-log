@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 59,
+  "next_topic_index": 60,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -318,6 +318,12 @@
       "topic_slug": "background-jobs-queues",
       "cycle": 2,
       "note": "notes/2026/11/2026-11-21-background-jobs-queues.md"
+    },
+    "2026-11-22": {
+      "topic_index": 29,
+      "topic_slug": "observability-logging",
+      "cycle": 2,
+      "note": "notes/2026/11/2026-11-22-observability-logging.md"
     }
   }
 }

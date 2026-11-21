@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-11-21: Background jobs dan antrean (Queues)](notes/2026/11/2026-11-21-background-jobs-queues.md)
+[2026-11-22: Observability dan Logging](notes/2026/11/2026-11-22-observability-logging.md)
 
 Track: `web-development` | Review: `pending` | Generator: `openrouter`
 <!-- latest-entry:end -->
