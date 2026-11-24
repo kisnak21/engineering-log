@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 61,
+  "next_topic_index": 62,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -330,6 +330,12 @@
       "topic_slug": "linux-filesystem",
       "cycle": 3,
       "note": "notes/2026/11/2026-11-23-linux-filesystem.md"
+    },
+    "2026-11-24": {
+      "topic_index": 1,
+      "topic_slug": "linux-users-permissions",
+      "cycle": 3,
+      "note": "notes/2026/11/2026-11-24-linux-users-permissions.md"
     }
   }
 }
