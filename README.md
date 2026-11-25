@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-11-24: User, group, dan permission Linux](notes/2026/11/2026-11-24-linux-users-permissions.md)
+[2026-11-25: Process, service, dan systemd](notes/2026/11/2026-11-25-processes-and-systemd.md)
 
 Track: `homelab` | Review: `pending` | Generator: `curriculum-fallback`
 <!-- latest-entry:end -->

@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 62,
+  "next_topic_index": 63,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -336,6 +336,12 @@
       "topic_slug": "linux-users-permissions",
       "cycle": 3,
       "note": "notes/2026/11/2026-11-24-linux-users-permissions.md"
+    },
+    "2026-11-25": {
+      "topic_index": 2,
+      "topic_slug": "processes-and-systemd",
+      "cycle": 3,
+      "note": "notes/2026/11/2026-11-25-processes-and-systemd.md"
     }
   }
 }
