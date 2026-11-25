@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 63,
+  "next_topic_index": 64,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -342,6 +342,12 @@
       "topic_slug": "processes-and-systemd",
       "cycle": 3,
       "note": "notes/2026/11/2026-11-25-processes-and-systemd.md"
+    },
+    "2026-11-26": {
+      "topic_index": 3,
+      "topic_slug": "ip-subnet-and-routing",
+      "cycle": 3,
+      "note": "notes/2026/11/2026-11-26-ip-subnet-and-routing.md"
     }
   }
 }
