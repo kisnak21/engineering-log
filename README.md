@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-11-26: IP address, subnet, dan routing](notes/2026/11/2026-11-26-ip-subnet-and-routing.md)
+[2026-11-27: Dasar firewall (UFW/iptables)](notes/2026/11/2026-11-27-firewall-basics.md)
 
 Track: `homelab` | Review: `pending` | Generator: `openrouter`
 <!-- latest-entry:end -->
