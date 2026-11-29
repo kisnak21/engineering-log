@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 67,
+  "next_topic_index": 68,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -366,6 +366,12 @@
       "topic_slug": "ssh-access",
       "cycle": 3,
       "note": "notes/2026/11/2026-11-29-ssh-access.md"
+    },
+    "2026-11-30": {
+      "topic_index": 7,
+      "topic_slug": "docker-images-containers",
+      "cycle": 3,
+      "note": "notes/2026/11/2026-11-30-docker-images-containers.md"
     }
   }
 }
