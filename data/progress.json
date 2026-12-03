@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 70,
+  "next_topic_index": 71,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -384,6 +384,12 @@
       "topic_slug": "docker-storage-backup",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-02-docker-storage-backup.md"
+    },
+    "2026-12-04": {
+      "topic_index": 10,
+      "topic_slug": "container-networking",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-04-container-networking.md"
     }
   }
 }
