@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-12-04: Docker network dan komunikasi service](notes/2026/12/2026-12-04-container-networking.md)
+[2026-12-05: Reverse proxy untuk beberapa service](notes/2026/12/2026-12-05-reverse-proxy.md)
 
 Track: `homelab` | Review: `pending` | Generator: `openrouter`
 <!-- latest-entry:end -->
