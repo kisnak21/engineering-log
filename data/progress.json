@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 72,
+  "next_topic_index": 73,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -396,6 +396,12 @@
       "topic_slug": "reverse-proxy",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-05-reverse-proxy.md"
+    },
+    "2026-12-06": {
+      "topic_index": 12,
+      "topic_slug": "vpn-wireguard",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-06-vpn-wireguard.md"
     }
   }
 }
