@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 74,
+  "next_topic_index": 75,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -408,6 +408,12 @@
       "topic_slug": "tls-certificates",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-07-tls-certificates.md"
+    },
+    "2026-12-08": {
+      "topic_index": 14,
+      "topic_slug": "monitoring-and-alerting",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-08-monitoring-and-alerting.md"
     }
   }
 }

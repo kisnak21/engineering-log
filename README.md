@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-12-07: TLS certificate dan HTTPS](notes/2026/12/2026-12-07-tls-certificates.md)
+[2026-12-08: Monitoring, metric, dan alert](notes/2026/12/2026-12-08-monitoring-and-alerting.md)
 
 Track: `homelab` | Review: `pending` | Generator: `curriculum-fallback`
 <!-- latest-entry:end -->
