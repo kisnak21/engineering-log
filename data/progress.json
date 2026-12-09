@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 75,
+  "next_topic_index": 76,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -414,6 +414,12 @@
       "topic_slug": "monitoring-and-alerting",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-08-monitoring-and-alerting.md"
+    },
+    "2026-12-09": {
+      "topic_index": 15,
+      "topic_slug": "ansible-basics",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-09-ansible-basics.md"
     }
   }
 }
