@@ -7,9 +7,9 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-12-09: Configuration management dengan Ansible](notes/2026/12/2026-12-09-ansible-basics.md)
+[2026-12-10: Manajemen Storage dan ZFS](notes/2026/12/2026-12-10-storage-zfs-raid.md)
 
-Track: `homelab` | Review: `pending` | Generator: `curriculum-fallback`
+Track: `homelab` | Review: `pending` | Generator: `openrouter`
 <!-- latest-entry:end -->
 
 ## Yang dijalankan otomatis
