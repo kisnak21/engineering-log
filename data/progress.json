@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 77,
+  "next_topic_index": 78,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -426,6 +426,12 @@
       "topic_slug": "storage-zfs-raid",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-10-storage-zfs-raid.md"
+    },
+    "2026-12-11": {
+      "topic_index": 17,
+      "topic_slug": "http-request-response",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-11-http-request-response.md"
     }
   }
 }
