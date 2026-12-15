@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-12-14: Kontrak API dan penanganan error](notes/2026/12/2026-12-14-api-contracts.md)
+[2026-12-15: Session, cookie, dan autentikasi web](notes/2026/12/2026-12-15-session-security.md)
 
 Track: `web-development` | Review: `pending` | Generator: `curriculum-fallback`
 <!-- latest-entry:end -->

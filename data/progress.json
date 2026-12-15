@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 81,
+  "next_topic_index": 82,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -450,6 +450,12 @@
       "topic_slug": "api-contracts",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-14-api-contracts.md"
+    },
+    "2026-12-15": {
+      "topic_index": 21,
+      "topic_slug": "session-security",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-15-session-security.md"
     }
   }
 }
