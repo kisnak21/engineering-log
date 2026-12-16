@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 83,
+  "next_topic_index": 84,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -462,6 +462,12 @@
       "topic_slug": "auth-jwt-oauth2",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-16-auth-jwt-oauth2.md"
+    },
+    "2026-12-17": {
+      "topic_index": 23,
+      "topic_slug": "database-design-normalization",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-17-database-design-normalization.md"
     }
   }
 }
