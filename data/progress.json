@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 84,
+  "next_topic_index": 85,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -468,6 +468,12 @@
       "topic_slug": "database-design-normalization",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-17-database-design-normalization.md"
+    },
+    "2026-12-18": {
+      "topic_index": 24,
+      "topic_slug": "postgresql-indexes",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-18-postgresql-indexes.md"
     }
   }
 }
