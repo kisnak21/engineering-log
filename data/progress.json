@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 85,
+  "next_topic_index": 86,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -474,6 +474,12 @@
       "topic_slug": "postgresql-indexes",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-18-postgresql-indexes.md"
+    },
+    "2026-12-19": {
+      "topic_index": 25,
+      "topic_slug": "automated-testing",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-19-automated-testing.md"
     }
   }
 }
