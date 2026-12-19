@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 86,
+  "next_topic_index": 87,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -480,6 +480,12 @@
       "topic_slug": "automated-testing",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-19-automated-testing.md"
+    },
+    "2026-12-20": {
+      "topic_index": 26,
+      "topic_slug": "github-actions-ci",
+      "cycle": 3,
+      "note": "notes/2026/12/2026-12-20-github-actions-ci.md"
     }
   }
 }
