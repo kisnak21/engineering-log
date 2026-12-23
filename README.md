@@ -7,9 +7,9 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-12-23: Observability dan Logging](notes/2026/12/2026-12-23-observability-logging.md)
+[2026-12-24: Linux filesystem dan path](notes/2026/12/2026-12-24-linux-filesystem.md)
 
-Track: `web-development` | Review: `pending` | Generator: `curriculum-fallback`
+Track: `homelab` | Review: `pending` | Generator: `curriculum-fallback`
 <!-- latest-entry:end -->
 
 ## Yang dijalankan otomatis

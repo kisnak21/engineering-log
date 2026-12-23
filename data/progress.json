@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 90,
+  "next_topic_index": 91,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -504,6 +504,12 @@
       "topic_slug": "observability-logging",
       "cycle": 3,
       "note": "notes/2026/12/2026-12-23-observability-logging.md"
+    },
+    "2026-12-24": {
+      "topic_index": 0,
+      "topic_slug": "linux-filesystem",
+      "cycle": 4,
+      "note": "notes/2026/12/2026-12-24-linux-filesystem.md"
     }
   }
 }
