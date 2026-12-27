@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 94,
+  "next_topic_index": 95,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -528,6 +528,12 @@
       "topic_slug": "ip-subnet-and-routing",
       "cycle": 4,
       "note": "notes/2026/12/2026-12-27-ip-subnet-and-routing.md"
+    },
+    "2026-12-28": {
+      "topic_index": 4,
+      "topic_slug": "firewall-basics",
+      "cycle": 4,
+      "note": "notes/2026/12/2026-12-28-firewall-basics.md"
     }
   }
 }
