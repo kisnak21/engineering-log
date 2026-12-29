@@ -1,5 +1,5 @@
 {
-  "next_topic_index": 95,
+  "next_topic_index": 96,
   "entries": {
     "2026-09-30": {
       "topic_index": 6,
@@ -534,6 +534,12 @@
       "topic_slug": "firewall-basics",
       "cycle": 4,
       "note": "notes/2026/12/2026-12-28-firewall-basics.md"
+    },
+    "2026-12-29": {
+      "topic_index": 5,
+      "topic_slug": "dns-basics",
+      "cycle": 4,
+      "note": "notes/2026/12/2026-12-29-dns-basics.md"
     }
   }
 }

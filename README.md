@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-12-28: Dasar firewall (UFW/iptables)](notes/2026/12/2026-12-28-firewall-basics.md)
+[2026-12-29: DNS dan resolusi nama](notes/2026/12/2026-12-29-dns-basics.md)
 
 Track: `homelab` | Review: `pending` | Generator: `curriculum-fallback`
 <!-- latest-entry:end -->
