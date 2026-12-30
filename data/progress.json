@@ -1,12 +1,6 @@
 {
-  "next_topic_index": 97,
+  "next_topic_index": 98,
   "entries": {
-    "2026-10-01": {
-      "topic_index": 7,
-      "topic_slug": "docker-images-containers",
-      "cycle": 1,
-      "note": "notes/2026/10/2026-10-01-docker-images-containers.md"
-    },
     "2026-10-02": {
       "topic_index": 8,
       "topic_slug": "docker-compose",
@@ -540,6 +534,12 @@
       "topic_slug": "ssh-access",
       "cycle": 4,
       "note": "notes/2026/12/2026-12-30-ssh-access.md"
+    },
+    "2026-12-31": {
+      "topic_index": 7,
+      "topic_slug": "docker-images-containers",
+      "cycle": 4,
+      "note": "notes/2026/12/2026-12-31-docker-images-containers.md"
     }
   }
 }
