@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2026-12-31: Docker image dan container](notes/2026/12/2026-12-31-docker-images-containers.md)
+[2027-01-01: Menata service dengan Docker Compose](notes/2027/01/2027-01-01-docker-compose.md)
 
 Track: `homelab` | Review: `pending` | Generator: `openrouter`
 <!-- latest-entry:end -->
