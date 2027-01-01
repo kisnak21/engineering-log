@@ -7,9 +7,9 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2027-01-01: Menata service dengan Docker Compose](notes/2027/01/2027-01-01-docker-compose.md)
+[2027-01-02: Docker volume dan dasar backup](notes/2027/01/2027-01-02-docker-storage-backup.md)
 
-Track: `homelab` | Review: `pending` | Generator: `openrouter`
+Track: `homelab` | Review: `pending` | Generator: `curriculum-fallback`
 <!-- latest-entry:end -->
 
 ## Yang dijalankan otomatis
