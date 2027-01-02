@@ -1,12 +1,6 @@
 {
-  "next_topic_index": 100,
+  "next_topic_index": 101,
   "entries": {
-    "2026-10-04": {
-      "topic_index": 10,
-      "topic_slug": "container-networking",
-      "cycle": 1,
-      "note": "notes/2026/10/2026-10-04-container-networking.md"
-    },
     "2026-10-05": {
       "topic_index": 11,
       "topic_slug": "reverse-proxy",
@@ -540,6 +534,12 @@
       "topic_slug": "docker-storage-backup",
       "cycle": 4,
       "note": "notes/2027/01/2027-01-02-docker-storage-backup.md"
+    },
+    "2027-01-03": {
+      "topic_index": 10,
+      "topic_slug": "container-networking",
+      "cycle": 4,
+      "note": "notes/2027/01/2027-01-03-container-networking.md"
     }
   }
 }

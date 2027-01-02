@@ -7,7 +7,7 @@ Catatan otomatis bukan klaim bahwa seluruh materi sudah dipelajari atau dikuasai
 ## Catatan terbaru
 
 <!-- latest-entry:start -->
-[2027-01-02: Docker volume dan dasar backup](notes/2027/01/2027-01-02-docker-storage-backup.md)
+[2027-01-03: Docker network dan komunikasi service](notes/2027/01/2027-01-03-container-networking.md)
 
 Track: `homelab` | Review: `pending` | Generator: `curriculum-fallback`
 <!-- latest-entry:end -->
